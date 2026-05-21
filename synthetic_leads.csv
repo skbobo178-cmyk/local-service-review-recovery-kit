@@ -1,0 +1,6 @@
+date,source,status,job_type,estimated_value,follow_up_due,review_requested,notes
+2026-05-12,missed call,quoted,mobile detail,$180,2026-05-13,no,Left voicemail; SMS quote sent 2h later
+2026-05-14,Google Business Profile,won,deep clean,$320,2026-05-16,yes,Customer replied after second follow-up
+2026-05-15,website form,no response,maintenance,$120,2026-05-16,no,No reply after initial estimate
+2026-05-16,referral,completed,paint correction,$450,2026-05-18,yes,Good review candidate
+2026-05-17,missed call,lost,wash package,$95,2026-05-17,no,No same-day text-back
