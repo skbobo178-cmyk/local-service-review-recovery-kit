@@ -25,10 +25,12 @@ Local Service Review Recovery Kit for small service businesses.
 
 ## External side effects
 
-None. No public post, contact form, DM, email, paid listing, or product checkout was submitted.
+- Public GitHub repository created: https://github.com/skbobo178-cmyk/local-service-review-recovery-kit
+- GitHub Pages landing page published and verified: https://skbobo178-cmyk.github.io/local-service-review-recovery-kit/
+- No public reply, contact form, DM, email, paid listing, or product checkout was submitted.
 
 ## Next approval points
 
-1. Publish landing page to GitHub Pages / Notion / existing domain.
-2. Approve 3–5 specific public replies/contact forms after I identify targets.
-3. Approve payment setup copy on Gumroad/Lemon Squeezy/owned checkout.
+1. Approve 3–5 specific public replies/contact forms after I identify targets.
+2. Approve payment setup copy on Gumroad/Lemon Squeezy/owned checkout.
+3. Approve whether to customize the landing page for one vertical first (mobile detailing, cleaning, handyman, landscaping, appliance repair, etc.).
